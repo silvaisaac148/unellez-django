@@ -44,6 +44,12 @@ yarn-debug.log*
 yarn-error.log*
 .eslintcache
 
+# AI-generated guides and utils
+PRESENTATION_GUIDE.md
+TECH_STACK.md
+models_list.txt
+test_gemini.py
+
 # OS
 .DS_Store
 Thumbs.db
